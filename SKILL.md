@@ -1,7 +1,6 @@
 ---
 name: jira-triage
 description: Triage Jira issues through evidence-based categories and readiness states, with explicit approval before changing Jira.
-disable-model-invocation: true
 ---
 
 # Jira Triage
