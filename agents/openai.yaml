@@ -1,0 +1,6 @@
+interface:
+  display_name: "Jira Triage"
+  short_description: "Classify and verify Jira work"
+  default_prompt: "Use $jira-triage to assess this Jira issue and recommend its next state."
+policy:
+  allow_implicit_invocation: false
