@@ -3,15 +3,30 @@ name: jira-triage
 description: Triage Jira issues through evidence-based categories and readiness states, with explicit approval before changing Jira.
 ---
 
-# Jira Triage
+# Jira triage
 
-## Workflow
+Produce an evidence-backed recommendation before changing an issue. Similarity
+to earlier work is a lead to investigate, not a reason to close or reclassify.
 
-1. Load the project profile under the version 1 contract and read the full issue, comments, history, labels, and related work.
-2. Check for duplicate implementation, prior rejection, missing information, and applicable repository context.
-3. For bugs or pull requests, verify the reported behavior with the safest available read-only checks.
-4. Recommend category, state, reasoning, evidence, and the next question or action.
-5. Ask for direction before changing labels, fields, status, comments, or assignments.
-6. Apply only the approved outcome through the configured Jira transport and report the result.
+## Establish the issue state
 
-Never invent missing facts or close an issue solely because it resembles existing work.
+Load the project profile under the version 1 contract. Read the full issue,
+comments, history, labels, links, parent or children, and related repository
+context. Check for duplicate implementation, prior decisions, missing
+information, ownership, and blocked dependencies.
+
+For a reported bug or code change, use the safest available read-only check to
+verify the claimed behaviour. Separate confirmed facts, inferences, and unknowns.
+If evidence conflicts, surface the conflict rather than choosing the convenient
+source.
+
+## Recommend before mutating
+
+Recommend the category, readiness or state, priority, owner if known, reasoning,
+evidence, and next question or action. Show the exact proposed field, label,
+status, comment, assignment, or link changes. Wait for explicit approval.
+
+Apply only approved changes through the configured Jira transport. Read the
+issue back and report the resulting state, URL, and any mismatch or partial
+failure. Never invent missing facts, infer assignment authority, or close an
+issue solely because it resembles existing work.
