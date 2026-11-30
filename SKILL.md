@@ -8,6 +8,9 @@ description: Triage Jira issues through evidence-based categories and readiness 
 Produce an evidence-backed recommendation before changing an issue. Similarity
 to earlier work is a lead to investigate, not a reason to close or reclassify.
 
+Use `jira-access` to select and authenticate the Jira transport for every
+Jira read and write in this workflow.
+
 ## Establish the issue state
 
 Load the target project's profile under [the version 1 contract]. For DISC the
@@ -28,8 +31,7 @@ Recommend the category, readiness or state, priority, owner if known, reasoning,
 evidence, and next question or action. Show the exact proposed field, label,
 status, comment, assignment, or link changes. Wait for explicit approval.
 
-Apply only approved changes, using `jira-access` to select and authenticate the
-Jira transport. Comments follow `agent-policy` → `references/attribution.md`. Read the
+Apply only approved changes. Comments follow `agent-policy` → `references/attribution.md`. Read the
 issue back and report the resulting state, URL, and any mismatch or partial
 failure. Never invent missing facts, infer assignment authority, or close an
 issue solely because it resembles existing work.
