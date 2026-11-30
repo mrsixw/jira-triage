@@ -16,9 +16,9 @@ fallback.
 ## Establish the issue state
 
 Load the target project's profile under [the version 1 contract]. Take the profile
-the user names; otherwise look for an installed skill that declares itself the
-profile provider for the target project and load its profile. Only when neither
-exists, ask the user for one. Read the full issue,
+the user names; otherwise load the one an installed skill that declares itself
+the target project's profile provider supplies, or the local Jira adapter's.
+Only when none exists, ask the user for one. Read the full issue,
 comments, history, labels, links, parent or children, and related repository
 context. Check for duplicate implementation, prior decisions, missing
 information, ownership, and blocked dependencies.
